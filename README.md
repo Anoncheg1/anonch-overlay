@@ -73,6 +73,10 @@ VK_LOADER_DEBUG=all \
 /usr/games/Gothic2Notr -g ./ 2>&1 | tee /tmp/gothic-vulkan.log
 ```
 
+Wayland will be supported soon: https://github.com/Try/Tempest/pull/121
+
+We need to update ebuild package for that and add fix from pull request.
+
 ## Note on Ebuild
 In Tempest, I was able to use system libraries (libpng, libsquish, zlib) as replacements for the source libraries. However, for Squish, the built-in header files are still used.
 
