@@ -106,6 +106,8 @@ EOF
 
 	# 4. Fix for: error: ‘zenkit::VInteractiveObject::<unnamed union>::state’ is deprecated
 	sed -i 's/\binter\.state\b/inter.state_count/g' game/world/objects/interactive.cpp || die "Failed to patch interactive.cpp"
+	# 5. Fix game/dmusic/soundfont.h:26:9: error: 'uint8_t' does not name a type
+	sed -i '/#include <memory>/i #include <cstdint>' game/dmusic/soundfont.h
 }
 
 src_configure() {

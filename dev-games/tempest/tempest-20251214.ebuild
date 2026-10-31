@@ -32,6 +32,7 @@ DEPEND="
 	vulkan? (
 		>=media-libs/vulkan-loader-1.4.304.0[X]
 		>=dev-util/vulkan-headers-1.4.304.0
+		media-libs/mesa[X]
 	)
 "
 RDEPEND="${DEPEND}"

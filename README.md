@@ -65,6 +65,14 @@ Try additional graphic enhancements: `-rt 1 -aa 2 -ms 1 -gi 1`
 
 You may try to optimize game with GCC flags, see [GentooWiki:Per-package_environment_variables](https://wiki.gentoo.org/wiki/Handbook:AMD64/Portage/Advanced#Per-package_environment_variables)
 
+Debug:
+```
+ls /usr/share/vulkan/icd.d/
+gothic1 $ VK_DRIVER_FILES=/usr/share/vulkan/icd.d/<one-of-file>.json \
+VK_LOADER_DEBUG=all \
+/usr/games/Gothic2Notr -g ./ 2>&1 | tee /tmp/gothic-vulkan.log
+```
+
 ## Note on Ebuild
 In Tempest, I was able to use system libraries (libpng, libsquish, zlib) as replacements for the source libraries. However, for Squish, the built-in header files are still used.
 
