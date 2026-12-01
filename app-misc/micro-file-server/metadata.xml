@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <github>https://github.com/Anoncheg1</github>
+    <name>Anoncheg1</name>
+  </maintainer>
+  <upstream>
+    <bugs-to>https://github.com/Anoncheg1/micro_file_server/issues</bugs-to>
+    <remote-id type="github">Anoncheg1/micro_file_server</remote-id>
+  </upstream>
+  <longdescription lang="en">
+    Allow simple HTTP/HTTPS file sharing between systems.
+    Serve current dir over HTTP/HTTPS (up/download). Network-exposed.Serve current dir over HTTP/HTTPS (up/download). Run only in an isolated, unprivileged dir.
+  </longdescription>
+</pkgmetadata>

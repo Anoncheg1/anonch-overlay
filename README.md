@@ -11,6 +11,7 @@
 - Telega - Unoffical Telegram client. Include:  net-libs/tdlib, app-emacs/rainbow-identifiers, app-emacs/visual-fill-column
 - OpenGothic - 2025 v1.0.3549: dev-games/zenkit, dev-games/tempest, games-engines/opengothic
 - Fallout - games-engines/fallout1-ce from `Github - alexbatalov/fallout1-ce`. For Fallout 1 game of Interplay.
+- app-misc/micro-file-server - Simple HTTP/HTTPS file sharing.
 
 Removed
 - sci-libs/caffe2-2.4.0-r2  - disable sci-libs/kineto, +numpy -> numpy
