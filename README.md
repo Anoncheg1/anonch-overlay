@@ -42,7 +42,7 @@ SCR_HEIGHT=1200
 
 
 # Gothic 1 and 2 in games-engines/opengothic
-[https://github.com/Try/OpenGothic]
+Screenshorts: [https://github.com/Try/OpenGothic/releases]
 
 Install binary and script to `/usr/games/Gothic2Notr` and `/usr/games/Gothic2Notr.sh` with softlink `/usr/bin/Gothic2Notr -> ../games/Gothic2Notr.sh`.
 
