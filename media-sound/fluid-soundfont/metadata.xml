@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>t.me@phase_aligned</email>
+		<name>Anoncheg</name>
+	</maintainer>
+	<longdescription lang="en">
+		Fluid R3 SoundFont files (GM and GS) packaged from from "GitHub - jlearman" release with fixed latencies for use with MIDI synthesizers such as TiMidity++.
+                sf2 SoundFront files for midi support in SDL2-mixer
+	</longdescription>
+	<upstream>
+		<remote-id type="github">Anoncheg1/fluid-soundfont-fork</remote-id>
+		<bugs-to>https://github.com/Anoncheg1/fluid-soundfont-fork/issues</bugs-to>
+	</upstream>
+</pkgmetadata>

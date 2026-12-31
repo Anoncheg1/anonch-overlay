@@ -12,6 +12,7 @@
 - OpenGothic - 2025 v1.0.3549: dev-games/zenkit, dev-games/tempest, games-engines/opengothic
 - Fallout - games-engines/fallout1-ce from `Github - alexbatalov/fallout1-ce`. For Fallout 1 game of Interplay.
 - app-misc/micro-file-server - Simple HTTP/HTTPS file sharing.
+- media-sound/fluid-soundfont - sf2 SoundFront files for midi support in SDL2-mixer USE=midi
 
 Removed
 - sci-libs/caffe2-2.4.0-r2  - disable sci-libs/kineto, +numpy -> numpy
